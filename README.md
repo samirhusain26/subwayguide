@@ -2,6 +2,8 @@
 
 A landscape home screen that turns a Moto G (3rd generation) into a subway departure board. The phone uses its own Wi-Fi and processor to fetch MTA arrivals, check service changes, look up weather and calculate when to leave.
 
+**Project page:** [Subway Board on samirhusain.info](https://www.samirhusain.info/artifacts/subway-board) · **Worked example:** [When Should I Leave for the Subway?](https://www.samirhusain.info/blog/when-to-leave-for-the-subway)
+
 ![Downtown 1 at 125 St, with a three-minute departure countdown and a rain forecast. Sample data.](docs/qa/board-rain.png)
 
 ## Install and set up the Moto
